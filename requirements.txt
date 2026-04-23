@@ -1,0 +1,12 @@
+streamlit
+yfinance
+pandas
+numpy
+matplotlib
+langchain
+chromadb
+sentence-transformers
+transformers
+torch
+newsapi-python
+scikit-learn
